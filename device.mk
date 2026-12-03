@@ -57,7 +57,7 @@ $(call soong_config_set,qtipower,mode_ext_lib,power-ext-oplus)
 
 # Sensors
 PRODUCT_PACKAGES += \
-    sensors.oplus
+    sensors.udfps
 
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
